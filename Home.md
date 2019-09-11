@@ -1,1 +1,1 @@
-Welcome to the dev.log wiki!
+Welcome to the dev.log archives! This is where I'll store all of my dev.log assignments for the class DIG4713-19FALL
