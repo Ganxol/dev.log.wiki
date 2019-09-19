@@ -1,0 +1,1 @@
+1. Looking forward from this recording, I feel like having a history of what I've done to serve as a reference for my projects to come. By keeping a log of my past projects I will create a basis of which to hone my skills by developments made as well as a progress chart to see how far I'll come as a developer. 
