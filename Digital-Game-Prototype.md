@@ -58,6 +58,7 @@ Tension: The tension in this game is mostly brought on by GLaDOS who’s dry hum
 
 Prototype Video:
 [Video Demonstration](https://www.youtube.com/watch?v=e74UgcKSXQA)
+
 JD Walks us through the Prototype
 Finished Look Concept:
 ![](https://grantsexp.files.wordpress.com/2019/09/0000002584.600x338.jpg)
